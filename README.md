@@ -125,8 +125,7 @@ Type `q` to exit the interactive loop.
 ### Batch evaluation across multiple RUL-improvement targets
 
 Run the sweep evaluator to compute the four CF properties + RUL
-improvement + per-engine runtime across all test engines at
-$\{+5\%, +10\%, +20\%, +30\%, +50\%\}$ targets:
+improvement + per-engine runtime across all test engines at `{+5%, +10%, +20%, +30%, +50%}` targets:
 
 ```bash
 python3 Evaluate_SurvCF_GitHub.py

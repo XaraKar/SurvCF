@@ -185,6 +185,60 @@ any censored multivariate time series. To port to a new dataset:
 
 ---
 
+## Datasets
+
+The framework is demonstrated on three public censored time series
+benchmarks. Each must be downloaded from the original source — they
+are **not** included in this repository.
+
+### 1. C-MAPSS (NASA, simulated turbofan engines)
+
+Single operating condition, single fault mode (FD001 sub-dataset
+used in this code).
+
+- **Primary source (NASA Open Data Portal)**:
+  [https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data)
+- **Mirror (Kaggle)**:
+  [https://www.kaggle.com/datasets/palbha/cmapss-jet-engine-simulated-data](https://www.kaggle.com/datasets/palbha/cmapss-jet-engine-simulated-data)
+
+After downloading, place `train_FD001.csv` at the path you set as
+`Address/to/the/data.csv` in `SurvCF_CMAPSS_GitHub.py`.
+
+> **Reference:** Saxena, A., Goebel, K., Simon, D., Eklund, N.
+> *Damage Propagation Modeling for Aircraft Engine Run-to-Failure
+> Simulation.* PHM 2008.
+
+### 2. N-CMAPSS (NASA / ETH Zürich, real flight envelopes)
+
+Run-to-failure trajectories under real flight conditions, distributed
+as eight HDF5 sub-files (`DS01`–`DS08`). The code in this repository
+uses the merged `DS01 + DS02 + DS03` subset.
+
+- **NASA PCoE Prognostics Data Repository**:
+  [https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/)
+
+> **Reference:** Arias Chao, M., Kulkarni, C., Goebel, K., Fink, O.
+> *Aircraft Engine Run-to-Failure Dataset under Real Flight
+> Conditions for Prognostics and Diagnostics.* Data, 6(1):5, 2021.
+> [https://doi.org/10.3390/data6010005](https://doi.org/10.3390/data6010005)
+
+### 3. Scania Component X (real-world heavy-duty trucks)
+
+Operational readouts from a fleet of heavy-duty trucks in regular
+service, released anonymized by Scania in 2024.
+
+- **SND (Swedish National Data Service) catalog entry**:
+  [https://researchdata.se/en/catalogue/dataset/2024-34/3](https://researchdata.se/en/catalogue/dataset/2024-34/3)
+- **Dataset paper (open access, *Scientific Data* 2025)**:
+  [https://www.nature.com/articles/s41597-025-04802-6](https://www.nature.com/articles/s41597-025-04802-6)
+
+
+> **Reference:** Scania Component~X dataset (publicly released 2024,
+> SND catalogue entry [`2024-34/3`](https://researchdata.se/en/catalogue/dataset/2024-34/3)).
+
+
+---
+
 ## Citation
 
 will be announced later

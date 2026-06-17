@@ -132,9 +132,6 @@ $\{+5\%, +10\%, +20\%, +30\%, +50\%\}$ targets:
 python3 Evaluate_SurvCF_GitHub.py
 ```
 
-> **Note**: The evaluator imports the pipeline as `import June3_CFSA_cmapss as cfsa`.
-> If you renamed the main file to `SurvCF_CMAPSS_GitHub.py`, update this
-> import to `import SurvCF_CMAPSS_GitHub as cfsa`.
 
 
 ---

@@ -1,0 +1,19 @@
+# SurvCF(t) — counterfactual explanations for survival models on time series
+#
+# Dependencies for SurvCF_CMAPSS_GitHub.py and Evaluate_SurvCF_GitHub.py.
+# Python 3.9+ is recommended.
+#
+# Install with:
+#     pip install -r requirements.txt
+
+# Core scientific stack
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+
+# Deep learning backbone (CPU build is sufficient — no GPU required)
+torch>=2.0
+
+# Plotting (used by SurvCF_CMAPSS_GitHub.py for diagnostic figures)
+matplotlib>=3.6
+seaborn>=0.12

@@ -8,7 +8,7 @@ import pandas as pd
 
 # Silence the interactive loop in the CFSA module at import
 sys.stdin = io.StringIO("q\n")
-import June3_CFSA_cmapss as cfsa
+import SurvCF_CMAPSS_GitHub as cfsa
 sys.stdin = sys.__stdin__
 print()
 
